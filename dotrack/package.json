@@ -1,0 +1,27 @@
+{
+  "name": "dotrack",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "turbo run dev --filter=@dotrack/web",
+    "dev:api": "turbo run dev --filter=@dotrack/api",
+    "dev:mobile": "turbo run dev --filter=@dotrack/mobile",
+    "dev": "turbo run dev --filter=@dotrack/web --filter=@dotrack/api",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
